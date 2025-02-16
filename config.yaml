@@ -6,20 +6,20 @@ sensors:
     hs: 14
   buttons:
     bt1: 9
-    bt2: 10
-    bt3: 11
+    bt2: 11
+    bt3: 10
   buzzer:
     buz: 26
   relays:
-    valve_1: 6
-    valve_2: 5
-    cooler: 13
-    power: 19
-    power_up: 23
-    power_down: 24
+    valve_1: 23
+    valve_2: 19
+    cooler: 24
+    power: 5
+    power_up: 6
+    power_down: 13
   water_level_sensors:
     ws1: 17
-    ws2: 27
+    ws2: 15
   display:
     data_pin: 7
     clk_pin: 8
@@ -29,16 +29,13 @@ sensors:
 
 program_parameters:
   wait_times:
-    wait_1: 5  # 1 minutes
-    wait_2: 24  # 40 minutes
-    repeat_wait: 0.5  # 0.5 seconds
-    cooler-stop-delay: 30  # 30 seconds
-    power_dec_pressed_time: 0.05  # Power decrement time
-    power_inc_pressed_time: 10  # Power increment time
-    warming-time-seconds: 30  # 60 seconds
-    work-time-seconds: 30  # 60 seconds
+    cooler-stop-delay: 60  # ohlazhdenie posle vikljuchenija
+    power_dec_pressed_time: 6.79  # ponizhenie moschnosti
+    power_inc_pressed_time: 10  # povishenie moschnosti
+    warming-time-seconds: 2400  # rabota na sebja
+    work-time-seconds: 3600  # vremja do zasekanija srednej temp
   temperature_thresholds:
-    min_temperature: 25.2
-    max_temperature: 28.5
-    power-off-cycle_one: 30
-  humidity_threshold: 80
+    min_temperature: 80.2  # temperatura vkljuchenija ohlazhdenija 
+    max_temperature: 77.5  # temperatura ponizhenija moschnosti
+    power-off-cycle_one: 99.0  # temperatura vikljuchenija pervogo progona
+  humidity_threshold: 80  # vlazhnostj
